@@ -29,18 +29,18 @@ public ResponseEntity<JSONResult> deleteVote(@RequestBody VoteVO voteVo, Binding
 */
 @Test
 public void voteDelete() throws Exception {
-		VoteVO vo = new VoteVO();
-		vo.setNo(26);
-		vo.setDel_timestamp("2020-06-21");
-		vo.setUser_id("skok1025");
+	VoteVO vo = new VoteVO();
+	vo.setNo(26);
+	vo.setDel_timestamp("2020-06-21");
+	vo.setUser_id("skok1025");
 		
-		ResultActions resultActions = 
-				mockMvc
-				.perform(
-						delete("/api/vote/").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+	ResultActions resultActions = 
+			mockMvc
+			.perform(
+					delete("/api/vote/").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 				
-		resultActions
-		.andExpect(status().isOk())
-		.andExpect(jsonPath("$.result", is("success")));
+	resultActions
+	.andExpect(status().isOk())
+	.andExpect(jsonPath("$.result", is("success")));
 }
 ``` 
