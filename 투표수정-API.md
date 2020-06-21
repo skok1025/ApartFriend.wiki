@@ -2,10 +2,10 @@
 #### ■ author : 김석현
 #### ■ request : put
 #### ■ params : voteVo (투표수정을 위한 vo)
- - no : 수정할 투표번호
- - title : 수정한 투표타이틀
- - start_timestamp : 수정한 투표시작시간
- - end_timestamp : 수정한 투표종료시간
+                - no : 수정할 투표번호
+                - title : 수정한 투표타이틀
+                - start_timestamp : 수정한 투표시작시간
+                - end_timestamp : 수정한 투표종료시간
 #### ■ response : 
 #### ■ 실제동작코드
 ```java
