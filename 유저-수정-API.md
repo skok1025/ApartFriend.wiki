@@ -1,9 +1,9 @@
-# 유저리스트 API (/api/user/)
+# 유저 수정 API (/api/user/)
 #### ■ author : 박경주
 #### ■ request : post
-#### ■ params : userVo (유저리스트 위한 vo)
+#### ■ params : userVo (유저 수정 위한 vo)
                
-	              - private String useFlag;
+	              - private String pwd;
 	             
 #### ■ response : 
 #### ■ 실제동작코드
