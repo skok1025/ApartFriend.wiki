@@ -2,6 +2,19 @@
 #### ■ author : 박경주
 #### ■ request : post
 #### ■ params : userVo (유저등록을 위한 vo)
+                      - private String userId;
+	              - private String unitNo;
+	              - private String name;
+	              - private String pwd;
+	              - private String gender;
+	              - private Integer phoneNum;
+	              - private String regDate;
+	              - private String cEmail;
+	              - private String cAddr;
+	              - private Integer roll;
+	              - private Integer headHouse;
+	              - private String useFlag;
+	              - private String ssn;
 #### ■ response : 
 #### ■ 실제동작코드
 ```java
