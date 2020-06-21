@@ -1,4 +1,4 @@
-# 투표조회 API (/api/vote/{startCol})
+# 투표조회 API (/api/vote/)
 #### ■ author : 김석현
 #### ■ request : post
 #### ■ params : voteVo (투표등록을 위한 vo)
