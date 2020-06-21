@@ -2,6 +2,9 @@
 #### ■ author : 김석현
 #### ■ request : delete
 #### ■ params : voteVo (투표삭제을 위한 vo)
+                - no : 삭제할 투표번호
+                - del_timestamp : 삭제시간 (존재유무로 삭제판단)
+                - user_id : 삭제할 user_id (등록한 id 와 다르면 삭제 진행 x )
 #### ■ response : 
 #### ■ 실제동작코드
 ```java
