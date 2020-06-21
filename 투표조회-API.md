@@ -10,8 +10,8 @@
 		@ApiImplicitParam(name = "startCol", value = "시작 인덱스", required = true, dataType = "Long", defaultValue = "") })
 @GetMapping("/{startCol}")
 public ResponseEntity<JSONResult> voteList(@PathVariable(value="startCol") Long startCol) {
-		List<VoteVO> list = voteService.getVoteList(startCol);
-		return ResponseEntity.status(HttpStatus.OK).body(JSONResult.success("투표조회 성공", list));
+	List<VoteVO> list = voteService.getVoteList(startCol);
+	return ResponseEntity.status(HttpStatus.OK).body(JSONResult.success("투표조회 성공", list));
 }
 ```
 #### ■ Tase Case 코드
@@ -22,15 +22,14 @@ public ResponseEntity<JSONResult> voteList(@PathVariable(value="startCol") Long 
 */
 @Test
 public void voteList() throws Exception {
-		ResultActions resultActions =
-				mockMvc
-				.perform(
-						get("/api/vote/0").contentType(MediaType.APPLICATION_JSON));
+	ResultActions resultActions =
+			mockMvc
+			.perform(
+				get("/api/vote/0").contentType(MediaType.APPLICATION_JSON));
 		
-		resultActions
-		.andExpect(status().isOk())
-		.andExpect(jsonPath("$.result", is("success")))
-		.andExpect(jsonPath("$.message", is("투표조회 성공")));
-						
+	resultActions
+	.andExpect(status().isOk())
+	.andExpect(jsonPath("$.result", is("success")))
+	.andExpect(jsonPath("$.message", is("투표조회 성공")));				
 }
 ``` 
