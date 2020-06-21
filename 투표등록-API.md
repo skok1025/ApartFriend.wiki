@@ -6,11 +6,11 @@
 #### ■ 실제동작코드
 ```java
 @ApiOperation(value = "투표등록 API")
-	@ApiImplicitParams({
+@ApiImplicitParams({
 		@ApiImplicitParam(name = "voteVo", value = "투표등록을 위한 vo", required = true, dataType = "VoteVo", defaultValue = "") 
-	})
-	@PostMapping("/")
-	public ResponseEntity<JSONResult> addVote(@RequestBody @Valid VoteVO voteVo, BindingResult bindresult) {
+})
+@PostMapping("/")
+public ResponseEntity<JSONResult> addVote(@RequestBody @Valid VoteVO voteVo, BindingResult bindresult) {
 		// 유효성 검사 실패시
 		if (bindresult.hasErrors()) {
 			List<FieldError> list = bindresult.getFieldErrors();
@@ -26,16 +26,16 @@
 		
 		return result == 1 ? ResponseEntity.status(HttpStatus.CREATED).body(JSONResult.success("투표등록 성공", result))
 				: ResponseEntity.status(HttpStatus.OK).body(JSONResult.fail("투표등록 실패"));
-	}
+}
 ```
 #### ■ Tase Case 코드
 ```java
 /**
-	 * 투표 등록 테스트
-	 * @throws Exception 예외
-	 */
-	@Test
-	public void voteAdd() throws Exception {
+* 투표 등록 테스트
+* @throws Exception 예외
+*/
+@Test
+public void voteAdd() throws Exception {
 		VoteVO vo = new VoteVO();
 		vo.setTitle("test title");
 		vo.setUser_id("skok1025");
@@ -58,6 +58,6 @@
 		resultActions
 		.andExpect(status().isCreated())
 		.andExpect(jsonPath("$.result", is("success")));
-	}
+}
 
 ``` 
