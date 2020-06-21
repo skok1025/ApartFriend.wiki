@@ -1,4 +1,4 @@
-# 투표조회 API (/api/vote/)
+# 투표삭제 API (/api/vote/)
 #### ■ author : 김석현
 #### ■ request : delete
 #### ■ params : voteVo (투표삭제을 위한 vo)
